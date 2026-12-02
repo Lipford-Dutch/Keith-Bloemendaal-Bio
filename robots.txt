@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lipford-dutch.github.io/Keith-Bloemendaal-Bio/sitemap.xml
